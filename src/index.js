@@ -98,8 +98,8 @@ const DEFAULT_LAYOUT_KEY = 'wide';
 const DISPLAY_TIME_ZONE = 'America/Chicago';
 
 // Text of the "no current slides" screen.
-const NO_SLIDES_TITLE = 'NO CURRENT NEWSLETTER';
-const NO_SLIDES_MESSAGE = 'Check back soon for new announcements.';
+const NO_SLIDES_TITLE = 'NO CURRENT HIGHLIGHTS';
+const NO_SLIDES_MESSAGE = 'Check back soon';
 // Short line shown under the QR code image. Leave empty for no caption.
 const NO_SLIDES_QR_CAPTION = 'Scan for the full newsletter';
 
